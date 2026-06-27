@@ -1,0 +1,36 @@
+{
+  "name": "نیساک",
+  "short_name": "نیساک",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#a62626",
+  "icons": [
+    {
+      "src": "/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+  {
+    "src": "/mobile.png",
+    "sizes": "320x703",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "نمای موبایل اپلیکیشن"
+  },
+  {
+    "src": "/desktop.png",
+    "sizes": "1547x868",
+    "type": "image/png",
+    "form_factor": "wide",
+    "label": "نمای دسکتاپ اپلیکیشن"
+  }
+]
+}
